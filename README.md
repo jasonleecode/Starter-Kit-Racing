@@ -23,6 +23,10 @@ Navigate with the arrow keys or D-pad. Enter or the bottom face button confirms 
 
 The third course card opens a 599-unit park circuit. Build speed on the start/finish straight, brake for the first chicane, then link the two woodland rights. The last change of direction leads onto the back straight and a sweeping turn back to the grid. The layout adapts Monza’s rhythm to the game's vehicles. [Formula 1 circuit guide](https://www.formula1.com/en/racing/2026/italy)
 
+### 上海国际 · Shanghai circuit
+
+Choose the fourth course card for a 1,380-unit lap. The opening right tightens into a spiral before the switchback. Carry speed through the middle-sector sweepers and unwind the steering early on the long back straight. Brake for the hairpin before returning past the red grandstand. The centerline is scaled and the tightest apexes widened for the game's vehicles. [Shanghai layout data](https://github.com/bacinger/f1-circuits/blob/master/circuits/cn-2004.geojson) · [Formula 1 circuit guide](https://www.formula1.com/en/information/china-shanghai-interational-circuit-shanghai.7ESK3ZQ5DHqihx3DpPZKWL)
+
 ### Controls
 
 | Action | Keyboard | Gamepad (Xbox / PlayStation) |

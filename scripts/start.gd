@@ -5,13 +5,14 @@ const BIKE = preload("res://scenes/vehicle-motorcycle.tscn")
 const SETTINGS_FILE = "user://racing_settings.cfg"
 const VEHICLES = ["拉力皮卡", "越野摩托"]
 const MONZA = preload("res://scripts/monza_course.gd")
-const COURSES = ["林地赛道", "四弯短环", "蒙扎长环"]
+const SHANGHAI = preload("res://scripts/shanghai_course.gd")
+const COURSES = ["林地赛道", "四弯短环", "蒙扎长环", "上海国际"]
 const LIME = Color("#d1fa56")
 const INK = Color("#122124")
 
 const Card = preload("res://scripts/selection_card.gd")
 const CAR_PHOTOS = [preload("res://sprites/menu/truck.png"), preload("res://sprites/menu/bike.png")]
-const TRACK_PHOTOS = [preload("res://sprites/menu/forest.png"), preload("res://sprites/menu/loop.png"), preload("res://sprites/menu/monza.png")]
+const TRACK_PHOTOS = [preload("res://sprites/menu/forest.png"), preload("res://sprites/menu/loop.png"), preload("res://sprites/menu/monza.png"), preload("res://sprites/menu/shanghai.png")]
 
 enum Page { HOME, GRID, SETTINGS, RACING, PAUSE }
 
@@ -51,6 +52,8 @@ func build_race(preview: bool) -> void:
 		build_short_course(race.get_node("GridMap"))
 	elif course_index == 2:
 		MONZA.build(race)
+	elif course_index == 3:
+		SHANGHAI.build(race)
 	race.process_mode = Node.PROCESS_MODE_DISABLED if preview else Node.PROCESS_MODE_PAUSABLE
 	if preview:
 		vehicle.get_node("Sphere").freeze = true
@@ -91,6 +94,12 @@ func frame_vehicle() -> void:
 
 func frame_course() -> void:
 	var camera: Camera3D = race.get_node("View/Camera")
+	if course_index == 3:
+		camera.global_position = SHANGHAI.CENTER + Vector3(0, 515, 130)
+		camera.far = 900
+		camera.look_at(SHANGHAI.CENTER)
+		camera.h_offset = -145
+		return
 	if course_index == 2:
 		camera.global_position = MONZA.CENTER + Vector3(112, 318, 0)
 		camera.far = 800
@@ -105,6 +114,7 @@ func frame_course() -> void:
 
 func show_page(next: Page) -> void:
 	page = next
+	column.offset_right = 635 if page == Page.GRID else 475
 	column.add_theme_constant_override("separation", 7 if page == Page.GRID else 12)
 	for child in column.get_children():
 		column.remove_child(child)
