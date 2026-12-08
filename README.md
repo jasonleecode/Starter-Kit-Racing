@@ -13,13 +13,26 @@ This package includes a basic template for a racing game in Godot 4.6. Includes 
 
 <p align="center"><img src="screenshots/screenshot.png"/></p>
 
+### Starting a race
+
+Choose **开始游戏** (Start), select a truck or motorcycle and a circuit, then choose **出发** (Drive). The garage previews the vehicle and shows the selected track from above. **设置** (Settings) saves master volume and fullscreen preferences between sessions.
+
+Navigate with the arrow keys or D-pad. Enter or the bottom face button confirms a selection. Escape or the right face button goes back in menus. During a race, press Escape or the controller’s Start/Options button to pause, resume, or return to the main menu.
+
+### 蒙扎长环 · Monza-inspired circuit
+
+The third course card opens a 599-unit park circuit. Build speed on the start/finish straight, brake for the first chicane, then link the two woodland rights. The last change of direction leads onto the back straight and a sweeping turn back to the grid. The layout adapts Monza’s rhythm to the game's vehicles. [Formula 1 circuit guide](https://www.formula1.com/en/racing/2026/italy)
+
 ### Controls
 
-| Key | Command |
-| --- | --- |
-| <kbd>W</kbd> | Accelerate/brake |
-| <kbd>S</kbd> | Brake/reverse |
-| <kbd>A</kbd> <kbd>D</kbd> | Steering |
+| Action | Keyboard | Gamepad (Xbox / PlayStation) |
+| --- | --- | --- |
+| Accelerate | W or ↑ | RT / R2, or A / Cross |
+| Brake, then reverse | S or ↓ | LT / L2, or B / Circle |
+| Switch between overhead and rear chase camera | C | Y / Triangle |
+| Steer | A and D, or ← and → | Left stick or D-pad left/right |
+
+The stick and triggers provide proportional control. The D-pad and face buttons apply full input.
 
 ### Instructions
 
